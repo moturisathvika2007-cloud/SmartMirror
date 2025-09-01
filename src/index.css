@@ -1,0 +1,429 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Global styles to disable ripple effects on IconButtons */
+.MuiIconButton-root {
+  transition: none !important;
+}
+
+.MuiIconButton-root::before,
+.MuiIconButton-root::after {
+  display: none !important;
+}
+
+.MuiTouchRipple-root {
+  display: none !important;
+}
+
+/* Specific styles for password visibility toggles */
+.MuiIconButton-root[disableRipple] {
+  background-color: transparent !important;
+}
+
+.MuiIconButton-root[disableRipple]:hover {
+  background-color: transparent !important;
+}
+
+.MuiIconButton-root[disableRipple]:focus {
+  background-color: transparent !important;
+}
+
+.MuiIconButton-root[disableRipple]:active {
+  background-color: transparent !important;
+}
+
+/* Theme color overrides for buttons and active states */
+.MuiButton-contained:not(.MuiButton-colorError) {
+  background-color: #CD8429 !important;
+}
+
+.MuiButton-contained:not(.MuiButton-colorError):hover {
+  background-color: #B67324 !important;
+}
+
+/* Active menu item styling */
+.MuiIconButton-root[data-active="true"] {
+  border: 2px solid #CD8429 !important;
+  color: #CD8429 !important;
+}
+
+.MuiIconButton-root[data-active="true"] .MuiTypography-root {
+  color: #CD8429 !important;
+}
+
+/* Hover effects for menu items */
+.MuiIconButton-root:hover {
+  border-color: #CD8429 !important;
+  color: #CD8429 !important;
+}
+
+.MuiIconButton-root:hover .MuiTypography-root {
+  color: #CD8429 !important;
+}
+
+/* Focus states */
+.MuiButton-root:focus-visible,
+.MuiIconButton-root:focus-visible {
+  outline: 2px solid #CD8429 !important;
+  outline-offset: 2px !important;
+}
+
+/* Override all primary color buttons */
+.MuiButton-root[color="primary"],
+.MuiButton-root.colorPrimary {
+  background-color: #CD8429 !important;
+  color: white !important;
+}
+
+.MuiButton-root[color="primary"]:hover,
+.MuiButton-root.colorPrimary:hover {
+  background-color: #B67324 !important;
+}
+
+/* Override outlined buttons */
+.MuiButton-outlined {
+  border-color: #CD8429 !important;
+  color: #CD8429 !important;
+}
+
+.MuiButton-outlined:hover {
+  border-color: #B67324 !important;
+  background-color: rgba(205, 132, 41, 0.1) !important;
+}
+
+/* Override text buttons */
+.MuiButton-text[color="primary"],
+.MuiButton-text.colorPrimary {
+  color: #CD8429 !important;
+}
+
+.MuiButton-text[color="primary"]:hover,
+.MuiButton-text.colorPrimary:hover {
+  background-color: rgba(205, 132, 41, 0.1) !important;
+}
+
+/* Override IconButton primary colors */
+.MuiIconButton-root[color="primary"],
+.MuiIconButton-root.colorPrimary {
+  color: #CD8429 !important;
+}
+
+.MuiIconButton-root[color="primary"]:hover,
+.MuiIconButton-root.colorPrimary:hover {
+  background-color: rgba(205, 132, 41, 0.1) !important;
+}
+
+/* Override Switch components */
+.MuiSwitch-root .MuiSwitch-switchBase.Mui-checked {
+  color: #CD8429 !important;
+}
+
+.MuiSwitch-root .MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track {
+  background-color: #CD8429 !important;
+}
+
+/* Override Typography primary colors */
+.MuiTypography-root[color="primary"],
+.MuiTypography-root.colorPrimary {
+  color: #CD8429 !important;
+}
+
+/* Force override for any remaining blue borders */
+*[style*="border-color: rgb(25, 118, 210)"],
+*[style*="border-color: #1976d2"],
+*[style*="border-color: rgb(25, 118, 210) !important"],
+*[style*="border-color: #1976d2 !important"] {
+  border-color: #CD8429 !important;
+}
+
+/* Force override for any remaining blue colors */
+*[style*="color: rgb(25, 118, 210)"],
+*[style*="color: #1976d2"],
+*[style*="color: rgb(25, 118, 210) !important"],
+*[style*="color: #1976d2 !important"] {
+  color: #CD8429 !important;
+}
+
+/* Aggressive focus state overrides */
+.MuiIconButton-root:focus,
+.MuiIconButton-root:focus-visible,
+.MuiIconButton-root:active {
+  border: 2px solid #CD8429 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Override any Material-UI focus styles */
+.MuiIconButton-root.Mui-focusVisible {
+  border: 2px solid #CD8429 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Override browser default focus outline */
+.MuiIconButton-root:focus {
+  outline: none !important;
+  border: 2px solid #CD8429 !important;
+}
+
+/* Specific override for active/clicked state */
+.MuiIconButton-root.Mui-active,
+.MuiIconButton-root:active {
+  border: 2px solid #CD8429 !important;
+  background-color: rgba(205, 132, 41, 0.1) !important;
+}
+
+/* Override any remaining blue focus rings */
+.MuiIconButton-root:focus-visible {
+  outline: 2px solid #CD8429 !important;
+  outline-offset: 2px !important;
+  border: 2px solid #CD8429 !important;
+}
+
+/* Remove any default browser focus styles */
+*:focus {
+  outline: none !important;
+}
+
+/* Override Material-UI input field focus borders */
+.MuiTextField-root .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline,
+.MuiTextField-root .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #CD8429 !important;
+}
+
+/* Override Material-UI input field label focus color */
+.MuiTextField-root .MuiInputLabel-root.Mui-focused {
+  color: #CD8429 !important;
+}
+
+/* Override Material-UI input field focus styles */
+.MuiTextField-root .MuiOutlinedInput-root.Mui-focused {
+  border-color: #CD8429 !important;
+}
+
+/* Override any blue borders on form elements */
+.MuiFormControl-root .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline,
+.MuiFormControl-root .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #CD8429 !important;
+}
+
+/* Override Material-UI select focus styles */
+.MuiSelect-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #CD8429 !important;
+}
+
+/* Override any remaining blue focus styles on form elements */
+.MuiFormControl-root .Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #CD8429 !important;
+}
+
+/* Override dropdown/select field label colors */
+.MuiFormControl-root .MuiInputLabel-root.Mui-focused,
+.MuiSelect-root .MuiInputLabel-root.Mui-focused {
+  color: #CD8429 !important;
+}
+
+/* Override dropdown/select field label colors when not focused but with value */
+.MuiFormControl-root .MuiInputLabel-root.MuiFormLabel-filled,
+.MuiSelect-root .MuiInputLabel-root.MuiFormLabel-filled {
+  color: #CD8429 !important;
+}
+
+/* Override any blue colors on dropdown labels */
+.MuiFormControl-root .MuiInputLabel-root,
+.MuiSelect-root .MuiInputLabel-root {
+  color: rgba(0, 0, 0, 0.6) !important;
+}
+
+.MuiFormControl-root .MuiInputLabel-root.Mui-focused,
+.MuiSelect-root .MuiInputLabel-root.Mui-focused {
+  color: #CD8429 !important;
+}
+
+/* Override dropdown field text color */
+.MuiSelect-root .MuiSelect-select {
+  color: rgba(0, 0, 0, 0.87) !important;
+}
+
+/* Override any blue colors on form labels */
+.MuiFormLabel-root.Mui-focused,
+.MuiFormLabel-root.MuiFormLabel-filled {
+  color: #CD8429 !important;
+}
+
+/* Ensure theme color on all interactive states */
+.MuiIconButton-root:hover,
+.MuiIconButton-root:focus,
+.MuiIconButton-root:active,
+.MuiIconButton-root.Mui-focusVisible {
+  border-color: #CD8429 !important;
+  color: #CD8429 !important;
+}
+
+/* Comprehensive button focus and active state overrides */
+.MuiButton-root:focus,
+.MuiButton-root:focus-visible,
+.MuiButton-root:active,
+.MuiButton-root.Mui-focusVisible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Override Material-UI button focus styles */
+.MuiButton-root.Mui-focusVisible {
+  outline: 2px solid #CD8429 !important;
+  outline-offset: 2px !important;
+}
+
+/* Override browser default button focus */
+.MuiButton-root:focus {
+  outline: none !important;
+}
+
+/* Button active/clicked state overrides */
+.MuiButton-root.Mui-active,
+.MuiButton-root:active {
+  background-color: #B67324 !important;
+  border-color: #B67324 !important;
+}
+
+/* Outlined button specific overrides */
+.MuiButton-outlined:focus,
+.MuiButton-outlined:focus-visible,
+.MuiButton-outlined:active,
+.MuiButton-outlined.Mui-focusVisible {
+  border-color: #CD8429 !important;
+  outline: 2px solid #CD8429 !important;
+  outline-offset: 2px !important;
+}
+
+/* Text button specific overrides */
+.MuiButton-text:focus,
+.MuiButton-text:focus-visible,
+.MuiButton-text:active,
+.MuiButton-text.Mui-focusVisible {
+  background-color: rgba(205, 132, 41, 0.1) !important;
+  outline: 2px solid #CD8429 !important;
+  outline-offset: 2px !important;
+}
+
+/* Override any remaining blue focus rings on buttons */
+.MuiButton-root:focus-visible {
+  outline: 2px solid #CD8429 !important;
+  outline-offset: 2px !important;
+}
+
+/* Remove any blue colors from button states */
+.MuiButton-root:hover,
+.MuiButton-root:focus,
+.MuiButton-root:active,
+.MuiButton-root.Mui-focusVisible {
+  border-color: #CD8429 !important;
+}
+
+/* Ensure all button text uses theme color when focused */
+.MuiButton-root:focus .MuiButton-label,
+.MuiButton-root:active .MuiButton-label {
+  color: inherit !important;
+}
+
+/* Override any Material-UI ripple effects */
+.MuiTouchRipple-root {
+  display: none !important;
+}
+
+/* Remove any default button styling */
+button:focus {
+  outline: none !important;
+}
+
+/* Force theme color on all button interactions - but preserve text color for contained buttons */
+.MuiButton-contained:hover,
+.MuiButton-contained:focus,
+.MuiButton-contained:active,
+.MuiButton-contained.Mui-focusVisible {
+  border-color: #CD8429 !important;
+  /* Don't override text color for contained buttons */
+}
+
+.MuiButton-outlined:hover,
+.MuiButton-outlined:focus,
+.MuiButton-outlined:active,
+.MuiButton-outlined.Mui-focusVisible,
+.MuiButton-text:hover,
+.MuiButton-text:focus,
+.MuiButton-text:active,
+.MuiButton-text.Mui-focusVisible,
+.MuiIconButton-root:hover,
+.MuiIconButton-root:focus,
+.MuiIconButton-root:active,
+.MuiIconButton-root.Mui-focusVisible {
+  border-color: #CD8429 !important;
+  color: #CD8429 !important;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
